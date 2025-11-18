@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+	<div class="main">
+		<input class="inn" type="text">
+		<div class="bottom">
+			<div class="left">
+				<button class="one" value="1" onclick="getValue(this)">1</button>
+				<button class="two" value="2" onclick="getValue(this)">2</button>
+				<button class="three" value="3" onclick="getValue(this)">3</button>
+				<button class="four" value="4" onclick="getValue(this)">4</button>
+				<button class="five" value="5" onclick="getValue(this)">5</button>
+				<button class="six" value="6" onclick="getValue(this)">6</button>
+				<button class="seven" value="7" onclick="getValue(this)">7</button>
+				<button class="eight" value="8" onclick="getValue(this)">8</button>
+				<button class="nine" value="9" onclick="getValue(this)">9</button>
+				<button class="clear" style="background-color: red; color: white;" onclick="clearInput()">C</button>
+				<button class="zero" value="0" onclick="getValue(this)">0</button>
+				<button class="bolish" value="=" onclick="getAction(this)">=</button>
+			</div>
+			<div class="right">
+				<button class="backspace" onclick="clearInput2()"></button>
+				<button class="plus" value="+" onclick="getAction(this)">+</button>
+				<button class="minus" value="-" onclick="getAction(this)">-</button>
+				<button class="kopaytirish" value="*" onclick="getAction(this)">*</button>
+				<button class="bolish" value="/" onclick="getAction(this)">/</button>
+
+			</div>
+		</div>
+	</div>
+</body>
+<script src="./script.js"></script>
+
+</html>
